@@ -61,8 +61,8 @@ claude-share{--claude-radius:12px;--claude-height:44px;--claude-font-family:Fred
 .note{color:var(--dim);max-width:38em;text-wrap:pretty}.note b{color:#fff}
 .hd{font-family:var(--disp);font-weight:700;font-size:3.1em;line-height:.8;color:#fff}
 /* title */
-.title{width:min(44%,25em);display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:.85em}
-.logo{font-family:var(--disp);font-weight:700;color:var(--sun);font-size:6.6em;line-height:.74;margin:0 0 .1em;paint-order:stroke fill;-webkit-text-stroke:.09em var(--ink);filter:drop-shadow(0 .05em 0 var(--coral)) drop-shadow(0 .045em 0 var(--ink))}
+.title{container-type:inline-size;width:min(44%,25em);display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:.85em}
+.logo{font-family:var(--disp);font-weight:700;color:var(--sun);font-size:min(6.6em,27cqw);white-space:nowrap;line-height:.74;margin:0 0 .1em;paint-order:stroke fill;-webkit-text-stroke:.09em var(--ink);filter:drop-shadow(0 .05em 0 var(--coral)) drop-shadow(0 .045em 0 var(--ink))}
 .logo span{display:block}.logo span+span{color:#7fdcff;font-size:1.26em}
 .title .b{justify-content:flex-start;text-align:start;padding-inline:1.1em}
 .title .b.xl svg{width:1.5em;height:1.5em}
@@ -187,7 +187,7 @@ kbd{display:inline-grid;place-items:center;min-width:1.8em;height:1.75em;padding
 #wb button.cur{background:var(--c);color:var(--ink)}
 .tank #wb{display:none}
 #toast{position:absolute;top:25%;left:50%;transform:translateX(-50%);width:max-content;max-width:60%;text-align:center;padding:.5em 1.1em;border-radius:.8em;background:#150c22e6;font-weight:600;z-index:3;pointer-events:none}
-#stage.touch .logo{font-size:5.6em}#stage.touch .title{gap:.7em}
+#stage.touch .logo{font-size:min(5.6em,27cqw)}#stage.touch .title{gap:.7em}
 #stage.touch .set{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2em}#stage.touch .vol i{width:.4em}#stage.touch .vol button{width:2.7em;height:2.5em}
 .rs{display:grid;gap:.7em;justify-items:center;width:100%}
 #stage.touch .rs{grid-template-columns:auto minmax(0,1fr);gap:.2em 1.8em}#stage.touch .rs .a{display:grid;gap:.6em;justify-items:center}
